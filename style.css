@@ -1,0 +1,64 @@
+/* General Styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f7fa;
+  color: #333;
+  text-align: center;
+}
+
+header {
+  background: #4a90e2;
+  color: white;
+  padding: 20px;
+}
+
+h1, h2 {
+  margin: 10px 0;
+}
+
+section {
+  margin: 20px;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Responsive Cards */
+.cards {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.card {
+  background: #4a90e2;
+  color: white;
+  padding: 30px;
+  flex: 1;
+  border-radius: 6px;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+  .cards {
+    flex-direction: column;
+  }
+}
+
+/* Quiz Section */
+.quiz-section button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #4a90e2;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.quiz-section button:hover {
+  background: #357abd;
+}
